@@ -1,0 +1,24 @@
+//
+//  Untitled.swift
+//  StoreFrontMobile
+//
+//  Created by Tony Tran on 2026-02-06.
+//
+import Foundation
+
+protocol NetworkRequest {
+    associatedtype Response: Decodable
+    var url: URLRequest { get }
+}
+
+struct ProductNetworkRequest: NetworkRequest {
+    typealias Response = [ProductDTO]
+
+    var url: URLRequest {
+        URLRequest(
+            url: URL(
+                string: "https://gist.githubusercontent.com/tsopin/22b7b6b32cef24dbf3dd98ffcfb63b1a/raw/6f379a4730ceb3c625afbcb0427ca9db7f7f3b8b/testProducts.json"
+            )!
+        )
+    }
+}
