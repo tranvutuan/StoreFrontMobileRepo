@@ -6,6 +6,10 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		91182C322F3689E50026C07F /* StoreFrontAppClip.app in Embed App Clips */ = {isa = PBXBuildFile; fileRef = 91182C102F3689E40026C07F /* StoreFrontAppClip.app */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+/* End PBXBuildFile section */
+
 /* Begin PBXContainerItemProxy section */
 		91182BEB2F3689480026C07F /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -21,13 +25,78 @@
 			remoteGlobalIDString = 91182BDC2F3689460026C07F;
 			remoteInfo = StoreFrontMobile;
 		};
+		91182C1F2F3689E50026C07F /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 91182BD52F3689460026C07F /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 91182C0F2F3689E40026C07F;
+			remoteInfo = StoreFrontAppClip;
+		};
+		91182C292F3689E50026C07F /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 91182BD52F3689460026C07F /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 91182C0F2F3689E40026C07F;
+			remoteInfo = StoreFrontAppClip;
+		};
+		91182C302F3689E50026C07F /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 91182BD52F3689460026C07F /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 91182C0F2F3689E40026C07F;
+			remoteInfo = StoreFrontAppClip;
+		};
 /* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		91182C372F3689E50026C07F /* Embed App Clips */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "$(CONTENTS_FOLDER_PATH)/AppClips";
+			dstSubfolderSpec = 16;
+			files = (
+				91182C322F3689E50026C07F /* StoreFrontAppClip.app in Embed App Clips */,
+			);
+			name = "Embed App Clips";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
 
 /* Begin PBXFileReference section */
 		91182BDD2F3689460026C07F /* StoreFrontMobile.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = StoreFrontMobile.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		91182BEA2F3689480026C07F /* StoreFrontMobileTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = StoreFrontMobileTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		91182BF42F3689480026C07F /* StoreFrontMobileUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = StoreFrontMobileUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		91182C102F3689E40026C07F /* StoreFrontAppClip.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = StoreFrontAppClip.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		91182C1E2F3689E50026C07F /* StoreFrontAppClipTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = StoreFrontAppClipTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		91182C282F3689E50026C07F /* StoreFrontAppClipUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = StoreFrontAppClipUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		91182C332F3689E50026C07F /* Exceptions for "StoreFrontAppClip" folder in "StoreFrontAppClip" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 91182C0F2F3689E40026C07F /* StoreFrontAppClip */;
+		};
+		91182CAA2F3694650026C07F /* Exceptions for "StoreFrontAppClipTests" folder in "StoreFrontAppClipUITests" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				products.json,
+			);
+			target = 91182C272F3689E50026C07F /* StoreFrontAppClipUITests */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedGroupBuildPhaseMembershipExceptionSet section */
+		91182CA92F3694650026C07F /* Exceptions for "StoreFrontAppClipTests" folder in "Compile Sources" phase from "StoreFrontAppClipTests" target */ = {
+			isa = PBXFileSystemSynchronizedGroupBuildPhaseMembershipExceptionSet;
+			buildPhase = 91182C1A2F3689E50026C07F /* Sources */;
+			membershipExceptions = (
+				products.json,
+			);
+		};
+/* End PBXFileSystemSynchronizedGroupBuildPhaseMembershipExceptionSet section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		91182BDF2F3689460026C07F /* StoreFrontMobile */ = {
@@ -43,6 +112,28 @@
 		91182BF72F3689480026C07F /* StoreFrontMobileUITests */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			path = StoreFrontMobileUITests;
+			sourceTree = "<group>";
+		};
+		91182C112F3689E40026C07F /* StoreFrontAppClip */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				91182C332F3689E50026C07F /* Exceptions for "StoreFrontAppClip" folder in "StoreFrontAppClip" target */,
+			);
+			path = StoreFrontAppClip;
+			sourceTree = "<group>";
+		};
+		91182C212F3689E50026C07F /* StoreFrontAppClipTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				91182CA92F3694650026C07F /* Exceptions for "StoreFrontAppClipTests" folder in "Compile Sources" phase from "StoreFrontAppClipTests" target */,
+				91182CAA2F3694650026C07F /* Exceptions for "StoreFrontAppClipTests" folder in "StoreFrontAppClipUITests" target */,
+			);
+			path = StoreFrontAppClipTests;
+			sourceTree = "<group>";
+		};
+		91182C2B2F3689E50026C07F /* StoreFrontAppClipUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = StoreFrontAppClipUITests;
 			sourceTree = "<group>";
 		};
 /* End PBXFileSystemSynchronizedRootGroup section */
@@ -69,6 +160,27 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		91182C0D2F3689E40026C07F /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		91182C1B2F3689E50026C07F /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		91182C252F3689E50026C07F /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
@@ -78,6 +190,9 @@
 				91182BDF2F3689460026C07F /* StoreFrontMobile */,
 				91182BED2F3689480026C07F /* StoreFrontMobileTests */,
 				91182BF72F3689480026C07F /* StoreFrontMobileUITests */,
+				91182C112F3689E40026C07F /* StoreFrontAppClip */,
+				91182C212F3689E50026C07F /* StoreFrontAppClipTests */,
+				91182C2B2F3689E50026C07F /* StoreFrontAppClipUITests */,
 				91182BDE2F3689460026C07F /* Products */,
 			);
 			sourceTree = "<group>";
@@ -88,6 +203,9 @@
 				91182BDD2F3689460026C07F /* StoreFrontMobile.app */,
 				91182BEA2F3689480026C07F /* StoreFrontMobileTests.xctest */,
 				91182BF42F3689480026C07F /* StoreFrontMobileUITests.xctest */,
+				91182C102F3689E40026C07F /* StoreFrontAppClip.app */,
+				91182C1E2F3689E50026C07F /* StoreFrontAppClipTests.xctest */,
+				91182C282F3689E50026C07F /* StoreFrontAppClipUITests.xctest */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -102,10 +220,12 @@
 				91182BD92F3689460026C07F /* Sources */,
 				91182BDA2F3689460026C07F /* Frameworks */,
 				91182BDB2F3689460026C07F /* Resources */,
+				91182C372F3689E50026C07F /* Embed App Clips */,
 			);
 			buildRules = (
 			);
 			dependencies = (
+				91182C312F3689E50026C07F /* PBXTargetDependency */,
 			);
 			fileSystemSynchronizedGroups = (
 				91182BDF2F3689460026C07F /* StoreFrontMobile */,
@@ -163,6 +283,74 @@
 			productReference = 91182BF42F3689480026C07F /* StoreFrontMobileUITests.xctest */;
 			productType = "com.apple.product-type.bundle.ui-testing";
 		};
+		91182C0F2F3689E40026C07F /* StoreFrontAppClip */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 91182C342F3689E50026C07F /* Build configuration list for PBXNativeTarget "StoreFrontAppClip" */;
+			buildPhases = (
+				91182C0C2F3689E40026C07F /* Sources */,
+				91182C0D2F3689E40026C07F /* Frameworks */,
+				91182C0E2F3689E40026C07F /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				91182C112F3689E40026C07F /* StoreFrontAppClip */,
+			);
+			name = StoreFrontAppClip;
+			packageProductDependencies = (
+			);
+			productName = StoreFrontAppClip;
+			productReference = 91182C102F3689E40026C07F /* StoreFrontAppClip.app */;
+			productType = "com.apple.product-type.application.on-demand-install-capable";
+		};
+		91182C1D2F3689E50026C07F /* StoreFrontAppClipTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 91182C382F3689E50026C07F /* Build configuration list for PBXNativeTarget "StoreFrontAppClipTests" */;
+			buildPhases = (
+				91182C1A2F3689E50026C07F /* Sources */,
+				91182C1B2F3689E50026C07F /* Frameworks */,
+				91182C1C2F3689E50026C07F /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				91182C202F3689E50026C07F /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				91182C212F3689E50026C07F /* StoreFrontAppClipTests */,
+			);
+			name = StoreFrontAppClipTests;
+			packageProductDependencies = (
+			);
+			productName = StoreFrontAppClipTests;
+			productReference = 91182C1E2F3689E50026C07F /* StoreFrontAppClipTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		91182C272F3689E50026C07F /* StoreFrontAppClipUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 91182C3B2F3689E50026C07F /* Build configuration list for PBXNativeTarget "StoreFrontAppClipUITests" */;
+			buildPhases = (
+				91182C242F3689E50026C07F /* Sources */,
+				91182C252F3689E50026C07F /* Frameworks */,
+				91182C262F3689E50026C07F /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				91182C2A2F3689E50026C07F /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				91182C2B2F3689E50026C07F /* StoreFrontAppClipUITests */,
+			);
+			name = StoreFrontAppClipUITests;
+			packageProductDependencies = (
+			);
+			productName = StoreFrontAppClipUITests;
+			productReference = 91182C282F3689E50026C07F /* StoreFrontAppClipUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
 /* End PBXNativeTarget section */
 
 /* Begin PBXProject section */
@@ -184,6 +372,17 @@
 						CreatedOnToolsVersion = 26.2;
 						TestTargetID = 91182BDC2F3689460026C07F;
 					};
+					91182C0F2F3689E40026C07F = {
+						CreatedOnToolsVersion = 26.2;
+					};
+					91182C1D2F3689E50026C07F = {
+						CreatedOnToolsVersion = 26.2;
+						TestTargetID = 91182C0F2F3689E40026C07F;
+					};
+					91182C272F3689E50026C07F = {
+						CreatedOnToolsVersion = 26.2;
+						TestTargetID = 91182C0F2F3689E40026C07F;
+					};
 				};
 			};
 			buildConfigurationList = 91182BD82F3689460026C07F /* Build configuration list for PBXProject "StoreFrontMobile" */;
@@ -203,6 +402,9 @@
 				91182BDC2F3689460026C07F /* StoreFrontMobile */,
 				91182BE92F3689480026C07F /* StoreFrontMobileTests */,
 				91182BF32F3689480026C07F /* StoreFrontMobileUITests */,
+				91182C0F2F3689E40026C07F /* StoreFrontAppClip */,
+				91182C1D2F3689E50026C07F /* StoreFrontAppClipTests */,
+				91182C272F3689E50026C07F /* StoreFrontAppClipUITests */,
 			);
 		};
 /* End PBXProject section */
@@ -223,6 +425,27 @@
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 		91182BF22F3689480026C07F /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		91182C0E2F3689E40026C07F /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		91182C1C2F3689E50026C07F /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		91182C262F3689E50026C07F /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -253,6 +476,27 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		91182C0C2F3689E40026C07F /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		91182C1A2F3689E50026C07F /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		91182C242F3689E50026C07F /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXSourcesBuildPhase section */
 
 /* Begin PBXTargetDependency section */
@@ -265,6 +509,21 @@
 			isa = PBXTargetDependency;
 			target = 91182BDC2F3689460026C07F /* StoreFrontMobile */;
 			targetProxy = 91182BF52F3689480026C07F /* PBXContainerItemProxy */;
+		};
+		91182C202F3689E50026C07F /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 91182C0F2F3689E40026C07F /* StoreFrontAppClip */;
+			targetProxy = 91182C1F2F3689E50026C07F /* PBXContainerItemProxy */;
+		};
+		91182C2A2F3689E50026C07F /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 91182C0F2F3689E40026C07F /* StoreFrontAppClip */;
+			targetProxy = 91182C292F3689E50026C07F /* PBXContainerItemProxy */;
+		};
+		91182C312F3689E50026C07F /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 91182C0F2F3689E40026C07F /* StoreFrontAppClip */;
+			targetProxy = 91182C302F3689E50026C07F /* PBXContainerItemProxy */;
 		};
 /* End PBXTargetDependency section */
 
@@ -538,6 +797,160 @@
 			};
 			name = Release;
 		};
+		91182C352F3689E50026C07F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = StoreFrontAppClip/StoreFrontAppClip.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 2WXTSL3TXG;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = StoreFrontAppClip/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = StoreFrontMobile;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.oowl.studio.StoreFrontMobile.Clip;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		91182C362F3689E50026C07F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = StoreFrontAppClip/StoreFrontAppClip.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 2WXTSL3TXG;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = StoreFrontAppClip/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = StoreFrontMobile;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.oowl.studio.StoreFrontMobile.Clip;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		91182C392F3689E50026C07F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 2WXTSL3TXG;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.oowl.studio.StoreFrontMobile.StoreFrontAppClipTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/StoreFrontAppClip.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/StoreFrontAppClip";
+			};
+			name = Debug;
+		};
+		91182C3A2F3689E50026C07F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 2WXTSL3TXG;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.oowl.studio.StoreFrontMobile.StoreFrontAppClipTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/StoreFrontAppClip.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/StoreFrontAppClip";
+			};
+			name = Release;
+		};
+		91182C3C2F3689E50026C07F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 2WXTSL3TXG;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.oowl.studio.StoreFrontMobile.StoreFrontAppClipUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = StoreFrontAppClip;
+			};
+			name = Debug;
+		};
+		91182C3D2F3689E50026C07F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 2WXTSL3TXG;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.oowl.studio.StoreFrontMobile.StoreFrontAppClipUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = StoreFrontAppClip;
+			};
+			name = Release;
+		};
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
@@ -573,6 +986,33 @@
 			buildConfigurations = (
 				91182C052F3689480026C07F /* Debug */,
 				91182C062F3689480026C07F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		91182C342F3689E50026C07F /* Build configuration list for PBXNativeTarget "StoreFrontAppClip" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				91182C352F3689E50026C07F /* Debug */,
+				91182C362F3689E50026C07F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		91182C382F3689E50026C07F /* Build configuration list for PBXNativeTarget "StoreFrontAppClipTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				91182C392F3689E50026C07F /* Debug */,
+				91182C3A2F3689E50026C07F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		91182C3B2F3689E50026C07F /* Build configuration list for PBXNativeTarget "StoreFrontAppClipUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				91182C3C2F3689E50026C07F /* Debug */,
+				91182C3D2F3689E50026C07F /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
