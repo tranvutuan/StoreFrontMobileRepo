@@ -8,6 +8,7 @@
 
 /* Begin PBXBuildFile section */
 		91182C322F3689E50026C07F /* StoreFrontAppClip.app in Embed App Clips */ = {isa = PBXBuildFile; fileRef = 91182C102F3689E40026C07F /* StoreFrontAppClip.app */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		91182ED42F36AD8A0026C07F /* README.md in Sources */ = {isa = PBXBuildFile; fileRef = 91182ED32F36AD830026C07F /* README.md */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -69,6 +70,7 @@
 		91182C102F3689E40026C07F /* StoreFrontAppClip.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = StoreFrontAppClip.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		91182C1E2F3689E50026C07F /* StoreFrontAppClipTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = StoreFrontAppClipTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		91182C282F3689E50026C07F /* StoreFrontAppClipUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = StoreFrontAppClipUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		91182ED32F36AD830026C07F /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
@@ -187,6 +189,7 @@
 		91182BD42F3689460026C07F = {
 			isa = PBXGroup;
 			children = (
+				91182ED32F36AD830026C07F /* README.md */,
 				91182BDF2F3689460026C07F /* StoreFrontMobile */,
 				91182BED2F3689480026C07F /* StoreFrontMobileTests */,
 				91182BF72F3689480026C07F /* StoreFrontMobileUITests */,
@@ -480,6 +483,7 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				91182ED42F36AD8A0026C07F /* README.md in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
